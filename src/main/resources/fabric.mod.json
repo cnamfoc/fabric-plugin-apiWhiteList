@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "whitelistapi",
+	"version": "${version}",
+	"name": "Whitelist API",
+	"description": "HTTP API for adding/removing players from the server whitelist. Supports Floodgate/Geyser Bedrock players.",
+	"authors": [
+		"cnamfoc"
+	],
+	"contact": {
+		"homepage": "https://github.com/cnamfoc/fabric-plugin-apiWhiteList",
+		"sources": "https://github.com/cnamfoc/fabric-plugin-apiWhiteList"
+	},
+	"license": "MPL-2.0",
+	"environment": "server",
+	"entrypoints": {
+		"main": [
+			"com.cnamfoc.whitelistapi.WhitelistApiMod"
+		]
+	},
+	"mixins": [
+		"whitelistapi.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	}
+}
